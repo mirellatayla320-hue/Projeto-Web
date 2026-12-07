@@ -1,94 +1,274 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mapeamento dos setores administrativos apresentados no portal Conheça o IF Baiano.">
-  <title>Mapeamento | Conheça o IF Baiano</title>
-  <link rel="stylesheet" href="css/style.css">
-  <style>
-    .mapa-intro { max-width: 760px; color: var(--suave); }
-    .mapa-fundo-azul { background:var(--azul-bb); }
-    .mapa-fundo-azul .cabecalho-secao h2, .mapa-fundo-azul .cabecalho-secao .sobretitulo { color:#fff; }
-    .mapa-fundo-azul > .container > .mapa-intro { color:rgba(255,255,255,.9); }
-    .mapa-fundo-azul .mapa-legenda span { background:rgba(255,255,255,.13); color:#fff; border-color:rgba(255,255,255,.35); }
-    .mapa-fundo-azul .mapa-nota { background:#fff; color:var(--suave); border-color:#fff; }
-    .mapa-fundo-azul .nota { color:rgba(255,255,255,.9); }
-    .mapa-fundo-azul .nota a { color:#fff; }
-    .mapa-legenda { display:flex; flex-wrap:wrap; gap:10px; margin:24px 0 30px; }
-    .mapa-legenda span { background:var(--azul-claro); color:var(--azul-marinho); border:1px solid var(--borda-azul); border-radius:30px; padding:7px 12px; font-size:12px; font-weight:700; }
-    .mapa-grade { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; align-items:stretch; }
-    .mapa-card { display:block; color:inherit; text-decoration:none; background:#fff; border:1px solid var(--borda-azul); border-top:5px solid var(--azul-bb); border-radius:10px; padding:22px; box-shadow:0 8px 24px rgba(0,27,68,.05); transition:transform .2s, box-shadow .2s; }
-    .mapa-card:hover, .mapa-card:focus-visible { transform:translateY(-4px); box-shadow:0 12px 28px rgba(0,27,68,.12); outline:2px solid var(--azul-medio); outline-offset:3px; }
-    .mapa-acao { display:inline-block; margin-top:16px; color:var(--azul-bb); font-size:13px; font-weight:700; }
-    .mapa-card:nth-child(2) { border-top-color:#3974C6; }
-    .mapa-card:nth-child(3) { border-top-color:#001B44; }
-    .mapa-card .mapa-num { color:var(--azul-medio); font-weight:700; font-size:12px; letter-spacing:.08em; }
-    .mapa-card h2 { color:var(--azul-marinho); font-size:20px; line-height:1.25; margin:10px 0; }
-    .mapa-card p { color:var(--suave); font-size:13px; }
-    .mapa-card strong { color:var(--azul-bb); font-size:12px; }
-    .mapa-nota { margin-top:28px; padding:17px 20px; background:var(--azul-fundo); border:1px solid var(--borda-azul); border-radius:8px; color:var(--suave); font-size:13px; }
-    .mapa-nota strong { color:var(--azul-marinho); }
-    @media(max-width:760px) { .mapa-grade { grid-template-columns:1fr; } }
-  </style>
-</head>
-<body>
-<header class="topo"><div class="container topo-conteudo">
-  <a class="marca" href="index.html"><span class="marca-simbolo">IF</span><span>Conheça o <strong>IF Baiano</strong><small>Campus Senhor do Bonfim</small></span></a>
-  <nav aria-label="Navegação principal">
-    <a href="index.html">Início</a><a href="setores.html">Setor de Administração</a><a class="ativo" href="mapeamento.html">Mapeamento</a><a href="desenvolvedores.html">Desenvolvedores</a><a href="fontes.html">Fontes e política</a>
-  </nav>
-</div></header>
-<main>
-  <section class="pagina-hero"><div class="container">
-    <span class="sobretitulo">ORGANIZAÇÃO DAS INFORMAÇÕES</span>
-    <h1>Qual setor você quer conhecer?</h1>
-    <p class="mapa-intro">Escolha um dos setores abaixo para consultar suas funções, serviços e informações de atendimento. Conforme novas entrevistas forem realizadas, outros setores poderão ser adicionados a esta página.</p>
-  </div></section>
-  <section class="secao mapa-fundo-azul">
-    <div class="container">
-    <div class="cabecalho-secao"><span class="sobretitulo">SETOR DE ADMINISTRAÇÃO</span><h2>Escolha uma área</h2></div>
-    <p class="mapa-intro">Clique em um cartão para abrir as informações do setor escolhido.</p>
-    <div class="mapa-legenda"><span>05 registros apresentados</span><span>Informações baseadas nas entrevistas</span><span>Conteúdo em atualização</span></div>
-    <div class="mapa-grade">
-      <a class="mapa-card" href="setores.html#nri" aria-label="Conhecer o Núcleo de Relações Institucionais">
-        <span class="mapa-num">01 • ESTÁGIOS</span>
-        <h2>Núcleo de Relações Institucionais (NRI)</h2>
-        <p>Viabiliza, formaliza, acompanha e valida os estágios curriculares obrigatórios. Também orienta os estudantes sobre procedimentos e documentação relacionados aos estágios.</p>
-        <strong>Atuação principal: estágios e relações institucionais.</strong>
-      <span class="mapa-acao">Ver informações do setor →</span></a>
-      <a class="mapa-card" href="setores.html#ntp" aria-label="Conhecer o Núcleo Técnico-Pedagógico">
-        <span class="mapa-num">02 • ENSINO</span>
-        <h2>Núcleo Técnico-Pedagógico (NTP)</h2>
-        <p>Oferece suporte e orientação aos estudantes em questões relacionadas ao ensino e à aprendizagem, às normas didáticas e aos processos pedagógicos.</p>
-        <strong>Atuação principal: apoio técnico-pedagógico.</strong>
-      <span class="mapa-acao">Ver informações do setor →</span></a>
-      <a class="mapa-card" href="setores.html#dac" aria-label="Conhecer a Diretoria Acadêmica">
-        <span class="mapa-num">03 • ADMINISTRAÇÃO</span>
-        <h2>Diretoria Acadêmica (DAC)</h2>
-        <p>Atua no atendimento e no apoio administrativo, auxiliando no encaminhamento de demandas e nas atividades relacionadas ao funcionamento acadêmico.</p>
-        <strong>Atuação principal: apoio administrativo e acadêmico.</strong>
-      <span class="mapa-acao">Ver informações do setor →</span></a>
-      <a class="mapa-card" href="setores.html#coordenacao" aria-label="Conhecer a Coordenação do Curso Técnico em Agropecuária Integrado ao Ensino Médio">
-        <span class="mapa-num">04 • CURSO DE AGROPECUÁRIA</span>
-        <h2>Coordenação do Curso Técnico em Agropecuária Integrado ao Ensino Médio</h2>
-        <p>Organiza e acompanha o funcionamento do curso, contribuindo para o bom andamento das atividades acadêmicas e para a orientação dos estudantes.</p>
-        <strong>Responsável pela entrevista: Diogo José Oliveira Souza.</strong>
-        <span class="mapa-acao">Ver informações do setor →</span>
-      </a>
-      <a class="mapa-card" href="setores.html#coordenacao-curso-informatica" aria-label="Conhecer a Coordenação do Curso Técnico em Informática Integrado ao Ensino Médio">
-        <span class="mapa-num">05 • CURSO DE INFORMÁTICA</span>
-        <h2>Coordenação do Curso Técnico em Informática Integrado ao Ensino Médio</h2>
-        <p>Acompanha questões relacionadas ao funcionamento do curso, dialoga com professores e estudantes e orienta demandas coletivas das turmas.</p>
-        <strong>Coordenadora: Izanete Marques Souza.</strong>
-        <span class="mapa-acao">Ver informações do setor →</span>
-      </a>
-    </div>
-    <div class="mapa-nota"><strong>Sobre o mapeamento crescer?</strong><br>Quando novas entrevistas forem realizadas, vamos acrescentar os setores correspondentes aqui, mantendo a mesma organização e usando apenas informações confirmadas no levantamento.</div>
-    <p class="nota">Para consultar detalhes de atendimento, contatos e outras informações já registradas, acesse a página <a href="setores.html">Setor de Administração</a>.</p>
-    </div>
-  </section>
-</main>
-<footer class="rodape"><div class="container rodape-superior"><a class="marca marca-rodape" href="index.html"><span class="marca-simbolo">IF</span><span>Conheça o <strong>IF Baiano</strong><small>Campus Senhor do Bonfim</small></span></a><p>Projeto feito por estudantes do 2º ano de Informática.</p></div><div class="container rodape-inferior"><span>Projeto acadêmico • Web I • Técnico em Informática • 2º ano • 2026</span><a href="desenvolvedores.html">Conheça os desenvolvedores →</a></div></footer>
-</body>
-</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mapeamento dos setores administrativos apresentados no portal Conheça o IF Baiano.">
+
+    <title>Mapeamento | Conheça o IF Baiano</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <body>
+    
+        <header class="topo">
+            <div class="container topo-conteudo">
+    
+                <a class="marca" href="index.html">
+                    <span class="marca-simbolo">IF</span>
+    
+                    <span>
+                        Conheça o <strong>IF Baiano</strong>
+                        <small>Campus Senhor do Bonfim</small>
+                    </span>
+                </a>
+    
+                <nav aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="setores.html">Setor de Administração</a>
+                    <a class="ativo" href="mapeamento.html">Mapeamento</a>
+                    <a href="desenvolvedores.html">Desenvolvedores</a>
+                    <a href="fontes.html">Fontes e política</a>
+                </nav>
+    
+            </div>
+        </header>
+    
+        <main>
+    
+            <section class="pagina-hero">
+                <div class="container">
+    
+                    <span class="sobretitulo">
+                        ORGANIZAÇÃO DAS INFORMAÇÕES
+                    </span>
+    
+                    <h1>Qual setor você quer conhecer?</h1>
+    
+                    <p class="mapa-intro">
+                        Escolha um dos setores abaixo para consultar suas funções,
+                        serviços e informações de atendimento. Conforme novas
+                        entrevistas forem realizadas, outros setores poderão
+                        ser adicionados a esta página.
+                    </p>
+    
+                </div>
+            </section>
+    
+            <section class="secao mapa-fundo-azul">
+    
+                <div class="container">
+    
+                    <div class="cabecalho-secao">
+                        <span class="sobretitulo">SETOR DE ADMINISTRAÇÃO</span>
+                        <h2>Escolha uma área</h2>
+                    </div>
+    
+                    <p class="mapa-intro">
+                        Clique em um cartão para abrir as informações
+                        do setor escolhido.
+                    </p>
+    
+                    <div class="mapa-legenda">
+                        <span>05 registros apresentados</span>
+                        <span>Informações baseadas nas entrevistas</span>
+                        <span>Conteúdo em atualização</span>
+                    </div>
+    
+                    <div class="mapa-grade">
+    
+                        <a class="mapa-card"
+                           href="setores.html#nri"
+                           aria-label="Conhecer o Núcleo de Relações Institucionais">
+    
+                            <span class="mapa-num">01 • ESTÁGIOS</span>
+    
+                            <h2>Núcleo de Relações Institucionais (NRI)</h2>
+    
+                            <p>
+                                Viabiliza, formaliza, acompanha e valida os
+                                estágios curriculares obrigatórios. Também
+                                orienta os estudantes sobre procedimentos
+                                e documentação relacionados aos estágios.
+                            </p>
+    
+                            <strong>
+                                Atuação principal: estágios e relações institucionais.
+                            </strong>
+    
+                            <span class="mapa-acao">
+                                Ver informações do setor →
+                            </span>
+    
+                        </a>
+    
+                        <a class="mapa-card"
+                           href="setores.html#ntp"
+                           aria-label="Conhecer o Núcleo Técnico-Pedagógico">
+    
+                            <span class="mapa-num">02 • ENSINO</span>
+    
+                            <h2>Núcleo Técnico-Pedagógico (NTP)</h2>
+    
+                            <p>
+                                Oferece suporte e orientação aos estudantes
+                                em questões relacionadas ao ensino e à
+                                aprendizagem, às normas didáticas e aos
+                                processos pedagógicos.
+                            </p>
+    
+                            <strong>
+                                Atuação principal: apoio técnico-pedagógico.
+                            </strong>
+    
+                            <span class="mapa-acao">
+                                Ver informações do setor →
+                            </span>
+    
+                        </a>
+    
+                        <a class="mapa-card"
+                           href="setores.html#dac"
+                           aria-label="Conhecer a Diretoria Acadêmica">
+    
+                            <span class="mapa-num">03 • ADMINISTRAÇÃO</span>
+    
+                            <h2>Diretoria Acadêmica (DAC)</h2>
+    
+                            <p>
+                                Atua no atendimento e no apoio administrativo,
+                                auxiliando no encaminhamento de demandas e
+                                nas atividades relacionadas ao funcionamento
+                                acadêmico.
+                            </p>
+    
+                            <strong>
+                                Atuação principal: apoio administrativo e acadêmico.
+                            </strong>
+    
+                            <span class="mapa-acao">
+                                Ver informações do setor →
+                            </span>
+    
+                        </a>
+    
+                        <a class="mapa-card"
+                           href="setores.html#coordenacao"
+                           aria-label="Conhecer a Coordenação do Curso Técnico em Agropecuária Integrado ao Ensino Médio">
+    
+                            <span class="mapa-num">
+                                04 • CURSO DE AGROPECUÁRIA
+                            </span>
+    
+                            <h2>
+                                Coordenação do Curso Técnico em Agropecuária
+                                Integrado ao Ensino Médio
+                            </h2>
+    
+                            <p>
+                                Organiza e acompanha o funcionamento do curso,
+                                contribuindo para o bom andamento das atividades
+                                acadêmicas e para a orientação dos estudantes.
+                            </p>
+    
+                            <strong>
+                                Responsável pela entrevista:
+                                Diogo José Oliveira Souza.
+                            </strong>
+    
+                            <span class="mapa-acao">
+                                Ver informações do setor →
+                            </span>
+    
+                        </a>
+    
+                        <a class="mapa-card"
+                           href="setores.html#coordenacao-curso-informatica"
+                           aria-label="Conhecer a Coordenação do Curso Técnico em Informática Integrado ao Ensino Médio">
+    
+                            <span class="mapa-num">
+                                05 • CURSO DE INFORMÁTICA
+                            </span>
+    
+                            <h2>
+                                Coordenação do Curso Técnico em Informática
+                                Integrado ao Ensino Médio
+                            </h2>
+    
+                            <p>
+                                Acompanha questões relacionadas ao funcionamento
+                                do curso, dialoga com professores e estudantes
+                                e orienta demandas coletivas das turmas.
+                            </p>
+    
+                            <strong>
+                                Coordenadora: Izanete Marques Souza.
+                            </strong>
+    
+                            <span class="mapa-acao">
+                                Ver informações do setor →
+                            </span>
+    
+                        </a>
+    
+                    </div>
+    
+                    <div class="mapa-nota">
+                        <strong>Sobre o mapeamento crescer?</strong>
+                        <br>
+    
+                        Quando novas entrevistas forem realizadas, vamos
+                        acrescentar os setores correspondentes aqui,
+                        mantendo a mesma organização e usando apenas
+                        informações confirmadas no levantamento.
+                    </div>
+    
+                    <p class="nota">
+                        Para consultar detalhes de atendimento, contatos
+                        e outras informações já registradas, acesse a página
+                        <a href="setores.html">Setor de Administração</a>.
+                    </p>
+    
+                </div>
+    
+            </section>
+    
+        </main>
+    
+        <footer class="rodape">
+    
+            <div class="container rodape-superior">
+    
+                <a class="marca marca-rodape" href="index.html">
+                    <span class="marca-simbolo">IF</span>
+    
+                    <span>
+                        Conheça o <strong>IF Baiano</strong>
+                        <small>Campus Senhor do Bonfim</small>
+                    </span>
+                </a>
+    
+                <p>
+                    Projeto feito por estudantes do 2º ano de Informática.
+                </p>
+    
+            </div>
+    
+            <div class="container rodape-inferior">
+    
+                <span>
+                    Projeto acadêmico • Web I • Técnico em Informática •
+                    2º ano • 2026
+                </span>
+    
+                <a href="desenvolvedores.html">
+                    Conheça os desenvolvedores →
+                </a>
+    
+            </div>
+    
+        </footer>
+    
+    </body>
+  </html>
